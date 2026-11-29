@@ -1,4 +1,4 @@
-console.log("Hello World");
+/*console.log("Hello World");
 let name = "John Doe";
 let age = 30;
 let marks = 85;
@@ -83,4 +83,4 @@ async function displayData() {
     console.log(result);
 }
 
-displayData();
+displayData();*/
